@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TURBO CATCH - 2513025034</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-panel">
+        <div class="hud-label">Score</div>
+        <div class="hud-value" id="score-display">0</div>
+      </div>
+
+      <div class="hud-panel" id="hud-center">
+        <div class="hud-title">⬡ TURBO CATCH ⬡</div>
+        <div id="timer-bar-wrap">
+          <div id="timer-bar"></div>
+        </div>
+      </div>
+
+      <div class="hud-panel">
+        <div class="hud-label">Level</div>
+        <div class="hud-value pink" id="level-display">1</div>
+        <div class="hud-label" style="margin-top: 6px">Combo</div>
+        <div class="hud-value yellow" id="combo-display">x1</div>
+      </div>
+    </div>
+
+    <div id="speed-bar">
+      <span class="speed-label">SPD</span>
+      <div id="speed-track"><div id="speed-fill"></div></div>
+    </div>
+
+    <div id="controls-panel">
+      <div class="ctrl-title">⬡ Controls</div>
+      <div class="ctrl-row">
+        <span class="key">S</span><span class="key">A</span
+        ><span class="key">W</span><span class="key">D</span> Gerakkan Mobil
+      </div>
+      <div class="ctrl-row"><span class="key">↑↓←→</span> Kamera</div>
+      <div class="ctrl-row"><span class="key">SHIFT</span> Turbo Boost</div>
+      <div class="ctrl-row"><span class="key">R</span> Reset Kamera</div>
+      <div class="ctrl-row">🖱 Drag — Putar Kamera</div>
+      <div class="ctrl-row">🖱 Hover — Info Objek</div>
+      <br>
+      <div class="overlay-sub">Nofa Ariko Aldiyansyah - 2513025034</div>
+    </div>
+
+    <div id="action-panel">
+      <button class="btn btn-primary" onclick="startGame()">▶ MULAI</button>
+      <button class="btn btn-warn" onclick="togglePause()">⏸ PAUSE</button>
+      <button class="btn btn-danger" onclick="resetGame()">↺ RESET</button>
+    </div>
+
+    <div id="hover-tip"></div>
+
+    <div id="combo-popup">COMBO!</div>
+
+    <div id="overlay">
+      <div class="overlay-sub">Nofa Ariko Aldiyansyah - 2513025034</div>
+      <div class="overlay-logo"> TURBO CATCH </div>
+      <div class="overlay-sub">Grafika Komputer 3D — Three.js</div>
+      <div class="overlay-msg">
+        Kendarai mobil untuk menangkap koin emas & hindari bom merah. Gunakan
+        SHIFT untuk turbo!
+      </div>
+      <div class="overlay-instructions">
+        <div class="instr-item">
+          <span class="key">S</span><span class="key">A</span
+          ><span class="key">W</span><span class="key">D</span> Gerakkan Mobil
+        </div>
+        <div class="instr-item"><span class="key">SHIFT</span> Turbo Boost</div>
+        <div class="instr-item">🖱 Drag Putar Kamera</div>
+        <div class="instr-item"><span class="key">↑↓←→</span> Orbit Kamera</div>
+        <div class="instr-item">Koin 🟡 +10 poin</div>
+        <div class="instr-item">Bom 💣 −30 poin</div>
+      </div>
+      <button
+        class="btn btn-primary"
+        style="font-size: 14px; padding: 14px 40px; margin-top: 10px"
+        onclick="startGame()"
+      >
+        🚀 MULAI GAME
+      </button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
